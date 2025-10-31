@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Absen.kuy</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header id="main-header">
+      <nav class="navlogo">
+        <img src="asset/logo.png" class="`logoimg" alt="" />
+        <nav class="logoname">
+          <h1 class="logo">ABSEN</h1>
+          <p>Lintang academy</p>
+        </nav>
+      </nav>
+      <a href="" class="a1">About</a>
+      <a href="" class="a2">platfrom</a>
+      <a href="documentasi.html" class="a3">documentasi</a>
+      <a href="javascript:void(0)" class="menu" onclick="toggleMenu()"
+        ><img src="asset/app.png" alt=""
+      /></a>
+    </header>
+    <nav id="menumobile" class="hidden">
+      <a href="" class="m1">About</a>
+      <a href="" class="m1">platfrom</a>
+      <a href="documentasi.html" class="a3">documentasi</a>
+    </nav>
+    <section>
+      <main class="main2">
+        <div class="container-intro">
+          <h1>
+            Lintang <span class="blue">Academy</span> <br />
+            Mulai <span class="blue">Karier</span>
+            <span class="blue">Impianmu!</span>
+          </h1>
+
+          <p>
+            Kehadiranmu hari ini adalah investasi untuk masa depanmu <br />
+            "Step by step, one by one, be sure that everything will be
+            achieved."
+          </p>
+
+          <a href="#main1" class="btn-absen">Absen sekarang</a>
+        </div>
+      </main>
+      <main class="main3">
+        <div class="container-card">
+          <div class="content-1" >
+            <div id="weather" class="card1">
+              <div id="weather-display">
+              <h3>Cuaca bukit bintang</h3>
+              <span id="weather-icon" style="font-size: 50px"></span>
+              <p id="weather-info">Loading...</p>
+              </div>
+            </div>
+          </div>
+          <div class="content-2">
+            <div>
+              <div>
+                <h3>Teacher Today's</h3>
+              </div>
+            </div>
+          </div>
+          <div class="content-3">
+            <div>
+              <div>
+                <h3>today's materi</h3>
+              </div>
+            </div>
+          </div>
+          <div class="content-4">
+              <div class="card4">
+                <h3 id="time">00:00:<span class="minuts">00</span></h3>
+              </div>
+          </div>
+        </div>
+      </main>
+      <main class="main1" id="main1">
+        <div class="container">
+          <div class="form-box login">
+            <form action="#">
+              <h1>ABSEN</h1>
+              <div class="input-box">
+                <input type="text" placeholder="Username" required />
+                <i class="bx bxs-user"></i>
+              </div>
+              <div class="input-box">
+                <input type="date" required />
+              </div>
+              <div class="forgot-link"></div>
+              <button type="submit" class="btn">Kirim</button>
+              <p>Lu absen Lu ganteng</p>
+            </form>
+          </div>
+
+          <div class="form-box register">
+            <form action="#">
+              <h1>ABSEN</h1>
+              <div class="input-box">
+                <input type="text" placeholder="Username" required />
+                <i class="bx bxs-user"></i>
+              </div>
+              <div class="input-box">
+                <input type="date" />
+              </div>
+              <button type="submit" class="btn">Kirim</button>
+            </form>
+          </div>
+
+          <div class="toggle-box">
+            <div class="toggle-panel toggle-left">
+              <h1><span class="kun">Hello,</span> GoodNight!</h1>
+              <p>Hati-Hati ya sayang!</p>
+              <button class="btn register-btn">Absen Pagi</button>
+            </div>
+            <div class="toggle-panel toggle-right">
+              <h1><span class="kun">Hello,</span> Goodmorning!</h1>
+              <p>mandi dulu ya sayang!</p>
+              <button class="btn login-btn">Absen malam</button>
+            </div>
+          </div>
+        </div>
+      </main>
+    </section>
+    <script src="main.js"></script>
+  </body>
+</html>
